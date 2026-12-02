@@ -1,4 +1,6 @@
--- Create Tables --
+-- De Voer data platform: database structure (no data)
+-- Run this before the trigger script (03_trigger_voorraad.sql).
+
 -- Invoices (header)
 CREATE TABLE dbo.Factuur (
     DocumentNummer varchar(20)   NOT NULL,
