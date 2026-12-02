@@ -102,16 +102,16 @@ de-voer-data-platform/
 ├── .env.example            # empty template for connection settings
 ├── sql/
 │   ├── 01_schema.sql       # CREATE TABLE statements (structure only)
-│   ├── 02_sample_data.sql  # synthetic example rows (optional)
+│   ├── 02_sample_data.sql  
 │   └── 03_trigger_voorraad.sql
 ├── scripts/
 │   ├── upload_invoice.py   # loads brewery invoices into Factuur / FactuurLijn
 │   └── upload_sumup.py     # loads the weekly SumUp article report into Verkoop
 └── docs/
-    └── dashboard.png       # anonymised screenshot (optional)
+    └── dashboard.png       # anonymised screenshot 
 ```
 
-## Setup
+## Setup yourself
 
 1. Create an Azure SQL database and run the scripts in `sql/` in order.
 2. Copy `.env.example` to `.env` and fill in your own connection settings. The `.env` file is ignored by Git and must never be committed.
@@ -124,12 +124,6 @@ de-voer-data-platform/
 
 Azure SQL Database (serverless), T-SQL (tables, trigger), Python, Power BI.
 
-## Possible improvements
-
-- Guard against loading the same weekly SumUp file twice (for example a unique key on source file and article), since a duplicate load would subtract stock twice.
-- Add stock increases from invoice lines, so deliveries update `Voorraad` automatically.
-- Schedule the uploads instead of running them by hand.
-- Add basic tests for the invoice and sales parsers.
 
 ## Context
 
