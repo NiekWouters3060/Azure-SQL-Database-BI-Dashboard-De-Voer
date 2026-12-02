@@ -1,0 +1,5 @@
+﻿TABLE_NAME,COLUMN_NAME
+Factuur,DocumentNummer
+FactuurLijn,LijnId
+Leden,LidID
+Verkoop,VerkoopId
